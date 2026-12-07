@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/capa.svg" alt="Anandrielle Jesus — Administração Pública, processos e dados" width="100%">
+  <img src="assets/capa.svg?v=2" alt="Anandrielle Jesus — Administração Pública, processos e dados" width="100%">
 </p>
 
 <p align="center">
