@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Anandrielle Jesus</title>
+<desc id="desc">Administração Pública, processos e dados. Organização, clareza e melhoria contínua.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#173f47"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7ce0c1"/><stop offset="1" stop-color="#b2d8ff"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+<circle cx="1080" cy="62" r="180" fill="#7ce0c1" fill-opacity=".07"/>
+<circle cx="1120" cy="255" r="122" fill="none" stroke="#7ce0c1" stroke-opacity=".24" stroke-width="2"/>
+<circle cx="1120" cy="255" r="82" fill="none" stroke="#b2d8ff" stroke-opacity=".24" stroke-width="2"/>
+<circle cx="1120" cy="255" r="42" fill="#7ce0c1" fill-opacity=".18"/>
+<rect x="53" y="49" width="7" height="222" rx="3.5" fill="url(#accent)"/>
+<text x="91" y="115" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" fill="#ffffff">Anandrielle Jesus</text>
+<text x="93" y="163" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#b8e8df">ADMINISTRAÇÃO PÚBLICA  ·  PROCESSOS  ·  DADOS</text>
+<line x1="93" y1="190" x2="765" y2="190" stroke="#ffffff" stroke-opacity=".23"/>
+<text x="93" y="230" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#e4eef3">Organização, clareza e melhoria contínua.</text>
+<rect x="93" y="252" width="248" height="35" rx="17.5" fill="#b8e8df" fill-opacity=".13" stroke="#b8e8df" stroke-opacity=".45"/>
+<text x="217" y="276" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e7fff8">UFF  ·  EXCEL  ·  POWER BI</text>
+</svg>
